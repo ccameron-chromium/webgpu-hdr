@@ -1,5 +1,5 @@
 # WebGPU Extended Range Brightness
-
+.
 ## Introduction
 
 This proposal introduces a mechanism through which WebGPU can draw colors
